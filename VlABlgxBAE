@@ -1,0 +1,22 @@
+```python
+import random
+
+numbers = []
+
+for _ in range(10):
+    numbers.append(random.randint(1, 100))
+
+print(numbers)
+
+max_num = max(numbers)
+min_num = min(numbers)
+
+print(f"The maximum number is: {max_num}")
+print(f"The minimum number is: {min_num}")
+
+sum_numbers = sum(numbers)
+average = sum_numbers / len(numbers)
+
+print(f"The sum of all numbers is: {sum_numbers}")
+print(f"The average of all numbers is: {average}")
+```
